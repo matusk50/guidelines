@@ -3,7 +3,7 @@ const lz={g:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s:(k,v
 const nb=s=>s.replace(/(^|\s)(\p{L}{1,2}) (?=\S)/gu,'$1$2\u00a0');
 const pis=t=>{$('s').textContent=nb(t)};
 const vol=async d=>{const c=new AbortController,t=setTimeout(()=>c.abort(),25000);try{const r=await fetch(URLA,{method:'POST',body:JSON.stringify(d),signal:c.signal});return await r.json()}finally{clearTimeout(t)}};
-let obs;const nacitaj=()=>obs||(obs=fetch('/obsah.bin?v=1798462728').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}));
+let obs;const nacitaj=()=>obs||(obs=fetch('/obsah.bin?v=1798467786').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}));
 /* titulok na plagáte sa poskladá, až keď si dnu */
 const Z=STU?['TU SA MENIA','TEXTY']:['TU SÚ VŠETKY','PRAVIDLÁ'],ABC='ABCDEFGHIJKLMNOPRSTUVZ';let hot=false;const TICHO=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const mies=(n=0)=>['z1','z2'].forEach((i,k)=>$(i).textContent=[...Z[k]].map((c,j)=>c===' '||j<n?c:ABC[Math.random()*ABC.length|0]).join(''));
